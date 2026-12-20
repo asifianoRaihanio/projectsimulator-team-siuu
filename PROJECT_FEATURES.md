@@ -9,3 +9,11 @@ Acceptance Criteria:
 - A crop must be selected before submission.
 
 **Status: Simulated**
+## US-18: Show image error
+As a Farmer, I want to get an explanation when my image is not valid, so that I can fix the issue.
+- Rejects unsupported formats
+- Rejects unreadable files
+- Rejects files larger than 10 MB
+- Shows a specific error message
+**Status: Implemented**
+
